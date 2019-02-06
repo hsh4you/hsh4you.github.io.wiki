@@ -77,4 +77,16 @@ Mi 15:00-16:00 gemeinsames Lernangebot
 Mi 16:00 Kochen & gemeinsam Essen
 Do 15:30-16:30 Sport für alle
 Do 17:00 gemeinsam Essen
+
+# Leos Hütte
+Mo 16:00-20:00 Küchengespräche, Basteln
+Mo 18:00-19:30 Zumba
+Di 16:00-18:00 Graffiti/Comic, Multimedia
+Mi 14:00-18:00 Multimedia
+Mi 17:00-19:00 Breakdance
+Do 15:00-18:00 Musizieren 
+Do 16:00-19:00 Kreatives Gestalten
+Fr 15:00-17:00 Musizieren
+Fr 16:00-20:00 Freizeitsport 
+Sa 12:00-15:00 Fußball (Halle Welsestr.)
 </code></pre>
