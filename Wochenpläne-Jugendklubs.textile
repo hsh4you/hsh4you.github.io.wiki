@@ -90,7 +90,7 @@ Fr 15:00-17:00 Musizieren
 Fr 16:00-20:00 Freizeitsport 
 Sa 12:00-15:00 Fußball (Halle Welsestr.)
 
-#Full House
+# Full House
 Mo 15:00 Kochen 
 Mo 20:00-22:00 Fußballtraining
 Di 16:00 Fitnesstraining 
