@@ -50,11 +50,11 @@ Fr 17:30-19:00 Tanzen (ab 12 J.)
 https://www.hsh4you.de/Jugendklubs/Kontaktladen_VIP.html
 Mo 16:00 Kochen
 Mo 16:30 HipHop & Streetdance
-Di Tonstudio (Anmeldung)
+Di 14:00 Tonstudio (Anmeldung)
 Mi 16:00 Kreativangebot
 Mi 17:00 Kicker-, Billard-, Tischtennistraining
 Do 17:00 VIP-Talk & Tonstudio (Anmeldung)
-Fr Wii/ Filme
+Fr 14:00 Wii/ Filme
 
 # Welseclub
 https://www.hsh4you.de/Jugendklubs/jfe_welseclub.html
@@ -63,10 +63,10 @@ Mo 16:15 Kampfkunsttraining (Kinder)
 Di 14:00-17:00 Fahrradwerkstatt
 Di 16:00 Tischtennis-AG
 Di 17:00 ClubAktiv (Ideensammlung)
-Mi gemeinsam Kochen & Essen
+Mi 13:00 gemeinsam Kochen & Essen
 Do 16:00 Basteln & Werken
 Do 18:00 Kampfkunst (Anfänger)
-Fr Rollenspiel, Gesellschaftsspiele
+Fr 13:00 Rollenspiel, Gesellschaftsspiele
 Fr 15:00 Let's talk about... (für Mädchen)
 
 # Trialog
