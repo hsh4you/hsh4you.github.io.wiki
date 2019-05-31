@@ -1,5 +1,5 @@
 Links zu den Jugendklubs:<br>https://www.hsh4you.de/Jugendklubs/Jugendklubs.html
-<pre><code>
+<pre>
 # ASP Fort Robinson
 https://www.hsh4you.de/Jugendklubs/ASP_Fort_Robinson.html
 Di 14-18 Hüttenbau
@@ -113,5 +113,4 @@ Di 16:00 Fitnesstraining
 Di 18:00-20:00 Volleyball (mit Gangway)
 Do 16:00 Fitnesstraining
 Fr 15:00 Kochen
-
-</code></pre>
+</pre>
