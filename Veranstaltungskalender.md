@@ -5,7 +5,7 @@ Mit dem bereits eingerichteten Google-Account `hsh4you.events@gmail.com` kannst 
 - Bearbeiten
 - Löschen
 
-Das zugehörige Passwort gibt es auf Anfrage an `contact@hsh4you.de`. Bitte den [Messenger Signal](https://de.wikipedia.org/wiki/Signal_(Messenger)) für verschlüsselte Kommunikation auf dem Smartphone installieren und deine Telefonnummer mit zur e-Mail hinzufügen.
+Das zugehörige Passwort gibt es auf Anfrage an `contact@hsh4you.de`. Bitte den [Messenger Signal](https://de.wikipedia.org/wiki/Signal_(Messenger)) für verschlüsselte Kommunikation auf dem Smartphone installieren und deine Telefonnummer zu deiner Anfrage hinzufügen.
 
 #### Nachteile
 - je frequentierter die Nutzung vieler, desto unübersichtlicher wird der Kalender
