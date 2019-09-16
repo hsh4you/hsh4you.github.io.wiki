@@ -1,4 +1,13 @@
-## Option 1: Verwendung von hsh4you.events@gmail.com
+## Option 1: Eigenen Google-Account verwenden (empfohlene Option)
+
+Vorteile:
+- alleiniger/nutzerlimitierter Zugriff auf einen/mehrere bereits eingerichtete Kalender
+- `@ Einrichtung` wird automatisch zum Titel hinzugefügt
+- Link zur Einrichtung wird automatisch zur Veranstaltung hinzugefügt
+
+Mail mit deiner Google-Mail-Adresse an `contact@hsh4you.de` und auf welche Kalender du gern Zugriff hättest.
+
+## Option 2: Verwendung von hsh4you.events@gmail.com
 
 Mit dem bereits eingerichteten Google-Account `hsh4you.events@gmail.com` kannst du Veranstaltungen
 - Hinzufügen
@@ -11,14 +20,4 @@ Das zugehörige Passwort gibt es auf Anfrage an `contact@hsh4you.de`. Bitte den 
 - je frequentierter die Nutzung vieler, desto unübersichtlicher wird der Kalender
 - jeder hat Zugriff auf alle Termine
 - man muss beim Titel manuell `@ <Einrichtung>` hinzufügen
-- man muss den Link zur Einrichtung manuell zu Beschreibung hinzufügen
-
-
-## Option 2: Eigenen Google-Account verwenden
-
-Vorteile:
-- alleiniger/nutzerlimitierter Zugriff auf einen/mehrere bereits eingerichtete Kalender
-- `@ Einrichtung` wird automatisch zum Titel hinzugefügt
-- Link zur Einrichtung wird automatisch zur Veranstaltung hinzugefügt
-
-Mail mit deiner Google-Mail-Adresse an `contact@hsh4you.de` und auf welche Kalender du gern Zugriff hättest.
+- man muss den Link zur Einrichtung manuell zur Beschreibung hinzufügen
