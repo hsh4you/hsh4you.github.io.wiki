@@ -14,7 +14,7 @@ Vorteile:
 - `@ Einrichtung` wird automatisch zum Titel hinzugefügt
 - Link zur Einrichtung wird automatisch zur Veranstaltung hinzugefügt
 
-Mail mit deiner Google-Mail-Adresse an contact@hsh4you.de und den Träger, den du vertrittst. Du erhälst dann eine Einladung zu einen/mehreren Trägerbezogenen Kalendern per e-Mail. Bei einem Jugendklub erhälst du Zugriff auf einen Kalender für Veranstaltungen und einen für einen Wochenplan.
+Mail mit deiner Google-Mail-Adresse an contact@hsh4you.de und den Träger, den du vertrittst. Du erhälst dann eine Einladung zu einen/mehreren Trägerbezogenen Kalendern per e-Mail. Als Jugendklub beispielsweise erhälst du Zugriff auf einen Kalender für Veranstaltungen und einen für einen Wochenplan.
 
 ## Option 2: Bereits eingerichteten Google-Account verwenden
 Es gibt einen bereits eingerichteten Google-Account hsh4you.events@gmail.com mit dem man auf einen einzelnen, gemeinsam verwendeten Google-Kalender lesend und schreibend zugreifen kann.
