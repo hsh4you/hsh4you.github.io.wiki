@@ -1,5 +1,10 @@
 ## Option 1: Eigenen Google-Account verwenden (empfohlen)
 
+Du kannst Veranstaltungen zu voreingerichteten Kalendern
+- Hinzufügen
+- Bearbeiten
+- Löschen
+
 Vorteile:
 - alleiniger/nutzerlimitierter Zugriff auf einen/mehrere bereits eingerichtete Kalender
 - `@ Einrichtung` wird automatisch zum Titel hinzugefügt
