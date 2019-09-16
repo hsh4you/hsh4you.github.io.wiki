@@ -1,4 +1,4 @@
-## Veranstaltungskalender
+# Veranstaltungskalender
 
 Jeder Interessierte kann Veranstaltungen zum Veranstaltungskalender
 - Hinzufügen
