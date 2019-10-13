@@ -7,7 +7,7 @@ Hierfür gibt es die folgenden zwei Optionen:
 
 ## Option 1: Eigenen Google-Account verwenden (empfohlen)
 
-Vorteile:
+#### Vorteile von Option 1
 - alleiniger/nutzerlimitierter Zugriff auf einen/mehrere bereits eingerichtete Kalender
 - `@ Einrichtung` wird automatisch zum Titel hinzugefügt
 - Link zur Einrichtung wird automatisch zur Veranstaltung hinzugefügt
@@ -17,9 +17,9 @@ Schreibe dann eine Mail mit deiner Google-Mail-Adresse an contact@hsh4you.de und
 
 ## Option 2: Bereits eingerichteten Google-Account verwenden
 Es gibt einen bereits eingerichteten Google-Account hsh4you.events@gmail.com mit dem man auf einen einzelnen, gemeinsam verwendeten Google-Kalender lesend und schreibend zugreifen kann.
-Das zugehörige Passwort gibt es auf Anfrage an contact@hsh4you.de. Bitte den [Messenger Signal](https://de.wikipedia.org/wiki/Signal_(Messenger)) für verschlüsselte Kommunikation auf dem Smartphone installieren und deine Telefonnummer zu deiner Anfrage hinzufügen.
+Das zugehörige Passwort gibt es auf Anfrage an contact@hsh4you.de. Bitte den Messenger [Signal](https://signal.org) (Wikipedia-Artikel siehe [hier](https://de.wikipedia.org/wiki/Signal_(Messenger))) für verschlüsselte Kommunikation auf dem Smartphone installieren und deine Telefonnummer zu deiner Anfrage hinzufügen.
 
-#### Nachteile
+#### Nachteile von Option 2
 - je frequentierter die Nutzung vieler, desto unübersichtlicher wird der Kalender
 - jeder hat Zugriff auf alle Termine
 - man muss beim Titel manuell `@ <Einrichtung>` hinzufügen
