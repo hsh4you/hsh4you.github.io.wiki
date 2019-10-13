@@ -1,5 +1,3 @@
-# Veranstaltungskalender
-
 Jeder Interessierte kann Veranstaltungen zum Veranstaltungskalender
 - Hinzufügen
 - Bearbeiten
