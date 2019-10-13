@@ -1,4 +1,4 @@
-Jeder Interessierte kann Veranstaltungen zum Veranstaltungskalender
+Jeder Interessierte kann Veranstaltungen zum [Veranstaltungskalender](https://www.hsh4you.de/calendar/calendar.html)
 - Hinzufügen
 - Bearbeiten
 - Löschen
