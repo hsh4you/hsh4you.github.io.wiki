@@ -18,8 +18,8 @@ Klicke [hier](https://calendar.google.com), um auf den/die freigegebenen Kalende
 
 ## Option 2: Bereits eingerichteten Google-Account verwenden
 Es gibt einen bereits eingerichteten Google-Account hsh4you.events@gmail.com mit dem man auf einen einzelnen, gemeinsam verwendeten Google-Kalender lesend und schreibend zugreifen kann.
-Das zugehörige Passwort gibt es auf Anfrage an contact@hsh4you.de. Bitte den Messenger [Signal](https://signal.org) (Wikipedia-Artikel siehe [hier](https://de.wikipedia.org/wiki/Signal_(Messenger))) für verschlüsselte Kommunikation auf dem Smartphone installieren und deine Telefonnummer zu deiner Anfrage hinzufügen.
-Sobald du die Zugangsdaten hast, klicke [hier](https://calendar.google.com), um auf den/die freigegebenen Kalender zugreifen und Veranstaltungen hinzufügen/bearbeiten/löschen zu können.
+Um das zugehörige Passwort zu erhalten, maile deine Telefonnummer an contact@hsh4you.de. Anschließend den Messenger [Signal](https://signal.org) (Wikipedia-Artikel siehe [hier](https://de.wikipedia.org/wiki/Signal_(Messenger))) für verschlüsselte Kommunikation auf dem Smartphone installieren.
+Dir wird dann das Passwort über Signal verschlüsselt zugesendet und du kannst dann [hier](https://calendar.google.com) auf den/die freigegebenen Kalender zugreifen und Veranstaltungen hinzufügen/bearbeiten/löschen zu können.
 
 #### Nachteile von Option 2
 - je frequentierter die Nutzung vieler, desto unübersichtlicher wird der Kalender
